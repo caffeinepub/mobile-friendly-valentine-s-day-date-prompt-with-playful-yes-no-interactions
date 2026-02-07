@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Mobile-friendly single-page website to ask girlfriend for a Valentine’s Day date with playful interactive Yes/No buttons.",
+  "architectural_notes": [
+    "Add a maximum scale cap for the “Yes” button growth to prevent it from becoming too large over repeated “No” evasions.",
+    "Ensure the “Try and catch me” label is rendered inside the “No” button (not as a floating element).",
+    "Keep the “pick me! pick me!” cloud positioned only above/near the “Yes” button.",
+    "Make “Yes” button growth very slow and gradual on each attempted “No” click/tap (smooth scaling step per event, still capped)."
+  ],
+  "known_issues": [
+    "“Yes” button grows too large during the interaction and needs its scaling reduced/capped.",
+    "“Try and catch me” text is incorrectly appearing above the “No” button like the “pick me!” cloud.",
+    "“Yes” button growth rate is too fast; should be slower and more gradual per “No” attempt."
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-create-a-mobile-first-single-page-ui-that-displays-the-prompt-text-exactly-would-you-like-to-go-out-on-a-date-on-valentine-s-day-with-two-options-below-yes-and-no",
+      "title": "Create a mobile-first single-page UI that displays the prompt text exactly: “Would you like to go out on a date on Valentine’s Day?” with two options below: “Yes” and “No”.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-playful-interaction-where-attempting-to-click-tap-the-no-option-causes-it-to-move-away-to-a-new-on-screen-position-remaining-visible-and-within-the-viewport-making-it-difficult-to-select",
+      "title": "Implement the playful interaction where attempting to click/tap the “No” option causes it to move away to a new on-screen position (remaining visible and within the viewport), making it difficult to select.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-the-no-option-moves-away-slightly-increase-the-size-of-the-yes-option-and-apply-a-subtle-bounce-animation-to-the-yes-option",
+      "title": "When the “No” option moves away, slightly increase the size of the “Yes” option and apply a subtle bounce animation to the “Yes” option.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-small-cloud-element-visually-above-near-the-yes-button-that-displays-the-text-exactly-pick-me-pick-me-and-animate-it-to-reinforce-that-the-yes-button-is-being-suggested",
+      "title": "Add a small cloud element visually above/near the “Yes” button that displays the text exactly: “pick me! pick me!” and animate it to reinforce that the “Yes” button is being suggested.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-define-a-coherent-romantic-visual-theme-for-the-page-colors-typography-spacing-and-button-styles-and-apply-it-consistently-across-the-ui",
+      "title": "Define a coherent romantic visual theme for the page (colors, typography, spacing, and button styles) and apply it consistently across the UI.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-reduce-and-cap-the-yes-button-growth-so-it-does-not-become-excessively-large-during-repeated-no-evasions-while-keeping-the-subtle-growth-bounce-behavior",
+      "title": "Reduce and cap the “Yes” button growth so it does not become excessively large during repeated “No” evasions, while keeping the subtle growth + bounce behavior.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-make-the-no-button-keep-moving-around-on-its-own-and-display-the-text-exactly-try-and-catch-me-while-remaining-visible-and-within-the-viewport-safe-area",
+      "title": "Make the “No” button keep moving around on its own and display the text exactly: “Try and catch me”, while remaining visible and within the viewport-safe area.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-text-try-and-catch-me-is-rendered-only-inside-the-no-button-not-as-a-floating-label-above-or-near-it-and-ensure-the-floating-cloud-bubble-with-the-text-pick-me-pick-me-is-visually-anchored-only-above-near-the-yes-button-never-above-near-the-no-button",
+      "title": "Ensure the text \"Try and catch me\" is rendered only inside the \"No\" button (not as a floating label above or near it), and ensure the floating cloud bubble with the text \"pick me! pick me!\" is visually anchored only above/near the \"Yes\" button (never above/near the \"No\" button).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-make-the-yes-button-grow-in-size-very-slowly-and-gradually-each-time-the-user-attempts-to-click-tap-press-the-no-button-user-triggered-dodges-only-while-keeping-an-upper-bound-so-the-yes-button-never-becomes-excessively-large",
+      "title": "Make the \"Yes\" button grow in size very slowly and gradually each time the user attempts to click/tap/press the \"No\" button (user-triggered dodges only), while keeping an upper bound so the \"Yes\" button never becomes excessively large.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a mobile website page with the prompt “Would you like to go out on a date on Valentine’s Day?” and interactive Yes/No options where No moves away when attempted and Yes slightly grows/bounces with a small cloud saying “pick me! pick me!”",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Make the “No” option keep moving around and display the text “Try and catch me”.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Mobile-friendly Valentine’s Day date prompt with playful Yes/No interactions",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        
+        /* Valentine's romantic color palette */
+        --romantic-cream: 0.97 0.02 35;
+        --romantic-rose: 0.65 0.18 15;
+        --romantic-deep: 0.35 0.08 15;
+        --romantic-medium: 0.55 0.06 15;
+        --romantic-muted: 0.92 0.015 25;
+        --romantic-light: 0.98 0.01 20;
+        
+        --background: var(--romantic-light);
+        --foreground: var(--romantic-deep);
+        --card: 1 0 0;
+        --card-foreground: 0.145 0 0;
+        --popover: 1 0 0;
+        --popover-foreground: 0.145 0 0;
+        --primary: var(--romantic-rose);
+        --primary-foreground: 0.985 0 0;
+        --secondary: 0.97 0 0;
+        --secondary-foreground: 0.205 0 0;
+        --muted: 0.97 0 0;
+        --muted-foreground: 0.556 0 0;
+        --accent: 0.97 0 0;
+        --accent-foreground: 0.205 0 0;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.922 0 0;
+        --input: 0.922 0 0;
+        --ring: 0.708 0 0;
+        --chart-1: 0.646 0.222 41.116;
+        --chart-2: 0.6 0.118 184.704;
+        --chart-3: 0.398 0.07 227.392;
+        --chart-4: 0.828 0.189 84.429;
+        --chart-5: 0.769 0.188 70.08;
+        --sidebar: 0.985 0 0;
+        --sidebar-foreground: 0.145 0 0;
+        --sidebar-primary: 0.205 0 0;
+        --sidebar-primary-foreground: 0.985 0 0;
+        --sidebar-accent: 0.97 0 0;
+        --sidebar-accent-foreground: 0.205 0 0;
+        --sidebar-border: 0.922 0 0;
+        --sidebar-ring: 0.708 0 0;
+    }
+
+    .dark {
+        --background: 0.145 0 0;
+        --foreground: 0.985 0 0;
+        --card: 0.205 0 0;
+        --card-foreground: 0.985 0 0;
+        --popover: 0.269 0 0;
+        --popover-foreground: 0.985 0 0;
+        --primary: 0.922 0 0;
+        --primary-foreground: 0.205 0 0;
+        --secondary: 0.269 0 0;
+        --secondary-foreground: 0.985 0 0;
+        --muted: 0.269 0 0;
+        --muted-foreground: 0.708 0 0;
+        --accent: 0.371 0 0;
+        --accent-foreground: 0.985 0 0;
+        --destructive: 0.704 0.191 22.216;
+        --destructive-foreground: 0.205 0 0;
+        --border: 1 0 0 / 10%;
+        --input: 1 0 0 / 15%;
+        --ring: 0.556 0 0;
+        --chart-1: 0.488 0.243 264.376;
+        --chart-2: 0.696 0.17 162.48;
+        --chart-3: 0.769 0.188 70.08;
+        --chart-4: 0.627 0.265 303.9;
+        --chart-5: 0.645 0.246 16.439;
+        --sidebar: 0.205 0 0;
+        --sidebar-foreground: 0.985 0 0;
+        --sidebar-primary: 0.488 0.243 264.376;
+        --sidebar-primary-foreground: 0.985 0 0;
+        --sidebar-accent: 0.269 0 0;
+        --sidebar-accent-foreground: 0.985 0 0;
+        --sidebar-border: 1 0 0 / 10%;
+        --sidebar-ring: 0.439 0 0;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+        overflow-x: hidden;
+        background: linear-gradient(135deg, oklch(var(--romantic-light)) 0%, oklch(var(--romantic-cream)) 100%);
+        min-height: 100vh;
+    }
+}
+
+@layer utilities {
+    .font-display {
+        font-family: 'Georgia', 'Cambria', 'Times New Roman', serif;
+    }
+    
+    .text-romantic-cream {
+        color: oklch(var(--romantic-cream));
+    }
+    
+    .text-romantic-rose {
+        color: oklch(var(--romantic-rose));
+    }
+    
+    .text-romantic-deep {
+        color: oklch(var(--romantic-deep));
+    }
+    
+    .text-romantic-medium {
+        color: oklch(var(--romantic-medium));
+    }
+    
+    .text-romantic-muted {
+        color: oklch(var(--romantic-muted));
+    }
+    
+    .bg-romantic-cream {
+        background-color: oklch(var(--romantic-cream));
+    }
+    
+    .bg-romantic-rose {
+        background-color: oklch(var(--romantic-rose));
+    }
+    
+    .bg-romantic-deep {
+        background-color: oklch(var(--romantic-deep));
+    }
+    
+    .bg-romantic-medium {
+        background-color: oklch(var(--romantic-medium));
+    }
+    
+    .bg-romantic-muted {
+        background-color: oklch(var(--romantic-muted));
+    }
+    
+    .border-romantic-rose {
+        border-color: oklch(var(--romantic-rose));
+    }
+    
+    .fill-romantic-rose {
+        fill: oklch(var(--romantic-rose));
+    }
+    
+    /* Safe area padding for mobile devices */
+    .safe-area-padding {
+        padding-left: max(1rem, env(safe-area-inset-left));
+        padding-right: max(1rem, env(safe-area-inset-right));
+        padding-top: max(1rem, env(safe-area-inset-top));
+        padding-bottom: max(1rem, env(safe-area-inset-bottom));
+    }
+}

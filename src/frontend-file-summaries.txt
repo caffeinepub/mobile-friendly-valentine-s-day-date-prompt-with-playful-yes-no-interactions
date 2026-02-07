@@ -1,0 +1,5 @@
+{
+  "frontend/src/App.tsx": "Single-page Valentine's Day date prompt with very slow, smooth Yes button growth (max 1.25x with tiny increments), auto-moving No button that avoids the centered Yes button area, and cloud bubble feedback positioned exclusively above the Yes button.",
+  "frontend/src/index.css": "Global styles with romantic Valentine's color palette (pinks, roses, cream) using OKLCH color system, custom utility classes for themed design, and safe-area padding utilities for mobile viewport compatibility.",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with custom animations (bounce-gentle, bob, float) for the playful button interactions and cloud bubble effects."
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-ensure-the-text-try-and-catch-me-is-rendered-only-inside-the-no-button-not-as-a-floating-label-above-or-near-it-and-ensure-the-floating-cloud-bubble-with-the-text-pick-me-pick-me-is-visually-anchored-only-above-near-the-yes-button-never-above-near-the-no-button",
+      "featureTitle": "Ensure the text \"Try and catch me\" is rendered only inside the \"No\" button (not as a floating label above or near it), and ensure the floating cloud bubble with the text \"pick me! pick me!\" is visually anchored only above/near the \"Yes\" button (never above/near the \"No\" button).",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-make-the-yes-button-grow-in-size-very-slowly-and-gradually-each-time-the-user-attempts-to-click-tap-press-the-no-button-user-triggered-dodges-only-while-keeping-an-upper-bound-so-the-yes-button-never-becomes-excessively-large",
+      "featureTitle": "Make the \"Yes\" button grow in size very slowly and gradually each time the user attempts to click/tap/press the \"No\" button (user-triggered dodges only), while keeping an upper bound so the \"Yes\" button never becomes excessively large.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,2 +1,3 @@
-# mobile-friendly-valentine-s-day-date-prompt-with-playful-yes-no-interactions
-Exported from Caffeine project: Mobile-friendly Valentine’s Day date prompt with playful Yes/No interactions
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

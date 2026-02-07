@@ -1,0 +1,71 @@
+{
+  "kind": "build_request",
+  "title": "Fix No-button label placement and slow down Yes-button growth on No attempts",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "text": "Ensure the text \"Try and catch me\" is rendered only inside the \"No\" button (not as a floating label above or near it), and ensure the floating cloud bubble with the text \"pick me! pick me!\" is visually anchored only above/near the \"Yes\" button (never above/near the \"No\" button).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4",
+          "msg-5",
+          "msg-6"
+        ],
+        "quotes": [
+          "The “Try and catch me” is above the “No” button like it says “Pick me!” Over “Yes” button."
+        ]
+      },
+      "acceptanceCriteria": [
+        "On all supported viewport sizes, the only text above/near the Yes button is the cloud bubble containing exactly \"pick me! pick me!\".",
+        "The \"No\" button contains the text exactly \"Try and catch me\" within the button bounds, with no separate floating/duplicate label visible elsewhere.",
+        "Hovering/touching the No button does not cause any additional tooltip/bubble text to appear above it."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Make the \"Yes\" button grow in size very slowly and gradually each time the user attempts to click/tap/press the \"No\" button (user-triggered dodges only), while keeping an upper bound so the \"Yes\" button never becomes excessively large.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4",
+          "msg-5",
+          "msg-6"
+        ],
+        "quotes": [
+          "Make the “Yes” button grow in size very slowly and gradually when she tried to click on “No”  everytime"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each user-triggered No dodge results in a small, subtle increase in the Yes button scale that feels noticeably slower than the current behavior.",
+        "Yes button scale changes animate smoothly (no sudden jumps), and the growth remains gradual across many No attempts.",
+        "The Yes button scale remains capped at a reasonable maximum and does not exceed the cap even after many No interactions.",
+        "Auto-movement of the No button (non-user-triggered) does not increase the Yes button size."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend changes must not modify any files under frontend/src/components/ui or any other paths listed as immutable in SYSTEM_CONTEXT.",
+    "Keep the backend as a single Motoko actor; no backend changes are required for these UI behavior fixes."
+  ],
+  "nonGoals": [
+    "Adding new screens or flows beyond the existing Valentine prompt and success screen.",
+    "Changing the prompt question text or introducing new user-facing copy unrelated to the specified fixes.",
+    "Adding backend persistence, analytics, or tracking for button interactions."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

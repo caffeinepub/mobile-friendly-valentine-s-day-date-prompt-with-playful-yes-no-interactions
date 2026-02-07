@@ -1,0 +1,40 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Valentine UI fixes: No-button label containment and slower capped Yes growth",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "summary": "Keep “Try and catch me” strictly inside the No button, and keep the “pick me! pick me!” cloud visually anchored only to the Yes button across viewports.",
+      "acceptanceCriteria": [
+        "On all supported viewport sizes, the only text above/near the Yes button is the cloud bubble containing exactly \"pick me! pick me!\".",
+        "The \"No\" button contains the text exactly \"Try and catch me\" within the button bounds, with no separate floating/duplicate label visible elsewhere.",
+        "Hovering/touching the No button does not cause any additional tooltip/bubble text to appear above it."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Adjust the Valentine prompt layout so the cloud bubble is positioned/stacked relative to the Yes button only (e.g., dedicated wrapper + z-index and positioning), and update No-button movement logic to avoid the Yes-button/cloud region (add an exclusion zone around the centered Yes cluster) so the bubble is never perceived as hovering above/near the No button. Confirm the No button renders only its internal label text with no extra hover/press label behavior."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Slow down and smooth Yes button growth on user-triggered No dodges, with a reasonable maximum cap and no growth from auto-moves.",
+      "acceptanceCriteria": [
+        "Each user-triggered No dodge results in a small, subtle increase in the Yes button scale that feels noticeably slower than the current behavior.",
+        "Yes button scale changes animate smoothly (no sudden jumps), and the growth remains gradual across many No attempts.",
+        "The Yes button scale remains capped at a reasonable maximum and does not exceed the cap even after many No interactions.",
+        "Auto-movement of the No button (non-user-triggered) does not increase the Yes button size."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Tune the Yes-scale growth algorithm to be much smaller per user-triggered dodge (lower starting increment and lower minimum increment), and reduce/confirm the max scale cap so it cannot become excessive. Ensure growth is only applied when the No dodge is user-triggered (keep auto-move path from affecting scale). Make the scale transition feel smoother by favoring transform-specific transitions/easing and reducing/removing any bounce effect that causes perceived jumps."
+        }
+      ]
+    }
+  ]
+}
